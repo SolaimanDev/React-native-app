@@ -1,0 +1,38 @@
+[
+  {
+    "id": "1",
+    "upazilaId": "1",
+    "name": "Dhanmondi Ward 1",
+    "bnName": "ধানমন্ডি ওয়ার্ড ১",
+    "coordinates": [
+      { "latitude": 23.7461, "longitude": 90.3742 },
+      { "latitude": 23.7500, "longitude": 90.3750 },
+      { "latitude": 23.7500, "longitude": 90.3800 },
+      { "latitude": 23.7461, "longitude": 90.3800 }
+    ]
+  },
+  {
+    "id": "2",
+    "upazilaId": "2",
+    "name": "Gulshan Ward 1",
+    "bnName": "গুলশান ওয়ার্ড ১",
+    "coordinates": [
+      { "latitude": 23.7808, "longitude": 90.4172 },
+      { "latitude": 23.7850, "longitude": 90.4180 },
+      { "latitude": 23.7850, "longitude": 90.4230 },
+      { "latitude": 23.7808, "longitude": 90.4230 }
+    ]
+  },
+  {
+    "id": "3",
+    "upazilaId": "3",
+    "name": "Mirpur Ward 1",
+    "bnName": "মিরপুর ওয়ার্ড ১",
+    "coordinates": [
+      { "latitude": 23.8223, "longitude": 90.3654 },
+      { "latitude": 23.8270, "longitude": 90.3660 },
+      { "latitude": 23.8270, "longitude": 90.3710 },
+      { "latitude": 23.8223, "longitude": 90.3710 }
+    ]
+  }
+]

@@ -1,0 +1,87 @@
+[
+  {
+    "id": "1",
+    "driverId": "driver_001",
+    "name": "Karim Rahman",
+    "rating": 4.8,
+    "totalRides": 1250,
+    "vehicleType": "sedan",
+    "vehicleModel": "Toyota Axio",
+    "vehicleNumber": "Dhaka Metro-GA-11-2345",
+    "coordinates": {
+      "latitude": 23.7515,
+      "longitude": 90.3883
+    },
+    "distance": 0.5,
+    "eta": 3,
+    "photo": "https://i.pravatar.cc/150?img=12"
+  },
+  {
+    "id": "2",
+    "driverId": "driver_002",
+    "name": "Rahim Uddin",
+    "rating": 4.9,
+    "totalRides": 2100,
+    "vehicleType": "suv",
+    "vehicleModel": "Honda CR-V",
+    "vehicleNumber": "Dhaka Metro-KA-15-6789",
+    "coordinates": {
+      "latitude": 23.7480,
+      "longitude": 90.3900
+    },
+    "distance": 0.8,
+    "eta": 5,
+    "photo": "https://i.pravatar.cc/150?img=33"
+  },
+  {
+    "id": "3",
+    "driverId": "driver_003",
+    "name": "Abdul Jabbar",
+    "rating": 4.7,
+    "totalRides": 890,
+    "vehicleType": "sedan",
+    "vehicleModel": "Toyota Allion",
+    "vehicleNumber": "Dhaka Metro-CHA-12-3456",
+    "coordinates": {
+      "latitude": 23.7530,
+      "longitude": 90.3850
+    },
+    "distance": 1.2,
+    "eta": 6,
+    "photo": "https://i.pravatar.cc/150?img=51"
+  },
+  {
+    "id": "4",
+    "driverId": "driver_004",
+    "name": "Faruk Ahmed",
+    "rating": 4.6,
+    "totalRides": 650,
+    "vehicleType": "bike",
+    "vehicleModel": "Honda CBR",
+    "vehicleNumber": "Dhaka Metro-BA-18-9012",
+    "coordinates": {
+      "latitude": 23.7490,
+      "longitude": 90.3920
+    },
+    "distance": 0.3,
+    "eta": 2,
+    "photo": "https://i.pravatar.cc/150?img=68"
+  },
+  {
+    "id": "5",
+    "driverId": "driver_005",
+    "name": "Shamsul Haque",
+    "rating": 4.9,
+    "totalRides": 1800,
+    "vehicleType": "sedan",
+    "vehicleModel": "Honda Civic",
+    "vehicleNumber": "Dhaka Metro-TA-20-4567",
+    "coordinates": {
+      "latitude": 23.7550,
+      "longitude": 90.3870
+    },
+    "distance": 1.5,
+    "eta": 7,
+    "photo": "https://i.pravatar.cc/150?img=14"
+  }
+]

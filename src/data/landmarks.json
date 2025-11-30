@@ -1,0 +1,82 @@
+[
+  {
+    "id": "1",
+    "name": "Bashundhara City Shopping Mall",
+    "type": "shopping",
+    "coordinates": {
+      "latitude": 23.7501,
+      "longitude": 90.3872
+    },
+    "address": "Panthapath, Dhaka"
+  },
+  {
+    "id": "2",
+    "name": "Hazrat Shahjalal International Airport",
+    "type": "airport",
+    "coordinates": {
+      "latitude": 23.8433,
+      "longitude": 90.3978
+    },
+    "address": "Kurmitola, Dhaka"
+  },
+  {
+    "id": "3",
+    "name": "National Parliament House",
+    "type": "government",
+    "coordinates": {
+      "latitude": 23.7627,
+      "longitude": 90.3772
+    },
+    "address": "Sher-e-Bangla Nagar, Dhaka"
+  },
+  {
+    "id": "4",
+    "name": "Dhaka University",
+    "type": "education",
+    "coordinates": {
+      "latitude": 23.7308,
+      "longitude": 90.3978
+    },
+    "address": "Shahbag, Dhaka"
+  },
+  {
+    "id": "5",
+    "name": "Ahsan Manzil",
+    "type": "heritage",
+    "coordinates": {
+      "latitude": 23.7085,
+      "longitude": 90.4061
+    },
+    "address": "Islampur Road, Dhaka"
+  },
+  {
+    "id": "6",
+    "name": "Jamuna Future Park",
+    "type": "shopping",
+    "coordinates": {
+      "latitude": 23.8103,
+      "longitude": 90.4292
+    },
+    "address": "Kuril, Dhaka"
+  },
+  {
+    "id": "7",
+    "name": "Kamalapur Railway Station",
+    "type": "transport",
+    "coordinates": {
+      "latitude": 23.7307,
+      "longitude": 90.4260
+    },
+    "address": "Kamalapur, Dhaka"
+  },
+  {
+    "id": "8",
+    "name": "Bangladesh National Museum",
+    "type": "museum",
+    "coordinates": {
+      "latitude": 23.7389,
+      "longitude": 90.3958
+    },
+    "address": "Shahbag, Dhaka"
+  }
+]

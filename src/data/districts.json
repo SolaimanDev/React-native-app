@@ -1,0 +1,62 @@
+[
+  {
+    "id": "1",
+    "divisionId": "1",
+    "name": "Dhaka",
+    "bnName": "ঢাকা",
+    "coordinates": {
+      "latitude": 23.8103,
+      "longitude": 90.4125
+    }
+  },
+  {
+    "id": "2",
+    "divisionId": "1",
+    "name": "Gazipur",
+    "bnName": "গাজীপুর",
+    "coordinates": {
+      "latitude": 24.0022,
+      "longitude": 90.4264
+    }
+  },
+  {
+    "id": "3",
+    "divisionId": "1",
+    "name": "Narayanganj",
+    "bnName": "নারায়ণগঞ্জ",
+    "coordinates": {
+      "latitude": 23.6238,
+      "longitude": 90.4995
+    }
+  },
+  {
+    "id": "4",
+    "divisionId": "1",
+    "name": "Tangail",
+    "bnName": "টাঙ্গাইল",
+    "coordinates": {
+      "latitude": 24.2513,
+      "longitude": 89.9167
+    }
+  },
+  {
+    "id": "5",
+    "divisionId": "2",
+    "name": "Chittagong",
+    "bnName": "চট্টগ্রাম",
+    "coordinates": {
+      "latitude": 22.3569,
+      "longitude": 91.7832
+    }
+  },
+  {
+    "id": "6",
+    "divisionId": "2",
+    "name": "Cox's Bazar",
+    "bnName": "কক্সবাজার",
+    "coordinates": {
+      "latitude": 21.4272,
+      "longitude": 92.0058
+    }
+  }
+]

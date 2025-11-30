@@ -1,0 +1,73 @@
+[
+  {
+    "id": "route_1",
+    "from": {
+      "latitude": 23.7501,
+      "longitude": 90.3872
+    },
+    "to": {
+      "latitude": 23.7308,
+      "longitude": 90.3978
+    },
+    "distance": 3.2,
+    "duration": 12,
+    "polyline": [
+      { "latitude": 23.7501, "longitude": 90.3872 },
+      { "latitude": 23.7480, "longitude": 90.3890 },
+      { "latitude": 23.7450, "longitude": 90.3910 },
+      { "latitude": 23.7420, "longitude": 90.3930 },
+      { "latitude": 23.7390, "longitude": 90.3950 },
+      { "latitude": 23.7360, "longitude": 90.3965 },
+      { "latitude": 23.7330, "longitude": 90.3975 },
+      { "latitude": 23.7308, "longitude": 90.3978 }
+    ]
+  },
+  {
+    "id": "route_2",
+    "from": {
+      "latitude": 23.8103,
+      "longitude": 90.4125
+    },
+    "to": {
+      "latitude": 23.7627,
+      "longitude": 90.3772
+    },
+    "distance": 6.5,
+    "duration": 18,
+    "polyline": [
+      { "latitude": 23.8103, "longitude": 90.4125 },
+      { "latitude": 23.8050, "longitude": 90.4100 },
+      { "latitude": 23.8000, "longitude": 90.4050 },
+      { "latitude": 23.7950, "longitude": 90.4000 },
+      { "latitude": 23.7900, "longitude": 90.3950 },
+      { "latitude": 23.7850, "longitude": 90.3900 },
+      { "latitude": 23.7800, "longitude": 90.3850 },
+      { "latitude": 23.7750, "longitude": 90.3810 },
+      { "latitude": 23.7700, "longitude": 90.3790 },
+      { "latitude": 23.7627, "longitude": 90.3772 }
+    ]
+  },
+  {
+    "id": "route_3",
+    "from": {
+      "latitude": 23.7808,
+      "longitude": 90.4172
+    },
+    "to": {
+      "latitude": 23.8433,
+      "longitude": 90.3978
+    },
+    "distance": 8.1,
+    "duration": 22,
+    "polyline": [
+      { "latitude": 23.7808, "longitude": 90.4172 },
+      { "latitude": 23.7900, "longitude": 90.4150 },
+      { "latitude": 23.8000, "longitude": 90.4120 },
+      { "latitude": 23.8100, "longitude": 90.4090 },
+      { "latitude": 23.8200, "longitude": 90.4050 },
+      { "latitude": 23.8300, "longitude": 90.4020 },
+      { "latitude": 23.8380, "longitude": 90.4000 },
+      { "latitude": 23.8433, "longitude": 90.3978 }
+    ]
+  }
+]

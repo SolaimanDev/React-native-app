@@ -1,0 +1,74 @@
+[
+  {
+    "id": "1",
+    "name": "Dhaka",
+    "bnName": "ঢাকা",
+    "coordinates": {
+      "latitude": 23.8103,
+      "longitude": 90.4125
+    }
+  },
+  {
+    "id": "2",
+    "name": "Chittagong",
+    "bnName": "চট্টগ্রাম",
+    "coordinates": {
+      "latitude": 22.3569,
+      "longitude": 91.7832
+    }
+  },
+  {
+    "id": "3",
+    "name": "Rajshahi",
+    "bnName": "রাজশাহী",
+    "coordinates": {
+      "latitude": 24.3745,
+      "longitude": 88.6042
+    }
+  },
+  {
+    "id": "4",
+    "name": "Khulna",
+    "bnName": "খুলনা",
+    "coordinates": {
+      "latitude": 22.8456,
+      "longitude": 89.5403
+    }
+  },
+  {
+    "id": "5",
+    "name": "Sylhet",
+    "bnName": "সিলেট",
+    "coordinates": {
+      "latitude": 24.8949,
+      "longitude": 91.8687
+    }
+  },
+  {
+    "id": "6",
+    "name": "Barisal",
+    "bnName": "বরিশাল",
+    "coordinates": {
+      "latitude": 22.7010,
+      "longitude": 90.3535
+    }
+  },
+  {
+    "id": "7",
+    "name": "Rangpur",
+    "bnName": "রংপুর",
+    "coordinates": {
+      "latitude": 25.7439,
+      "longitude": 89.2752
+    }
+  },
+  {
+    "id": "8",
+    "name": "Mymensingh",
+    "bnName": "ময়মনসিংহ",
+    "coordinates": {
+      "latitude": 24.7471,
+      "longitude": 90.4203
+    }
+  }
+]

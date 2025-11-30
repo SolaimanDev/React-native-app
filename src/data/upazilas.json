@@ -1,0 +1,52 @@
+[
+  {
+    "id": "1",
+    "districtId": "1",
+    "name": "Dhanmondi",
+    "bnName": "ধানমন্ডি",
+    "coordinates": {
+      "latitude": 23.7461,
+      "longitude": 90.3742
+    }
+  },
+  {
+    "id": "2",
+    "districtId": "1",
+    "name": "Gulshan",
+    "bnName": "গুলশান",
+    "coordinates": {
+      "latitude": 23.7808,
+      "longitude": 90.4172
+    }
+  },
+  {
+    "id": "3",
+    "districtId": "1",
+    "name": "Mirpur",
+    "bnName": "মিরপুর",
+    "coordinates": {
+      "latitude": 23.8223,
+      "longitude": 90.3654
+    }
+  },
+  {
+    "id": "4",
+    "districtId": "1",
+    "name": "Uttara",
+    "bnName": "উত্তরা",
+    "coordinates": {
+      "latitude": 23.8759,
+      "longitude": 90.3795
+    }
+  },
+  {
+    "id": "5",
+    "districtId": "1",
+    "name": "Motijheel",
+    "bnName": "মতিঝিল",
+    "coordinates": {
+      "latitude": 23.7330,
+      "longitude": 90.4172
+    }
+  }
+]
